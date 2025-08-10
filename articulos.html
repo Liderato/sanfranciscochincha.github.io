@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>EntrelineasPE</title>
+
+    <link rel="icon" href="img/entrelineaspe-logo-ico.ico" type="image/x-icon">
+
+    <script src="https://kit.fontawesome.com/fa84c3b96d.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <link rel="stylesheet" href="css/principal.css">
+    <link rel="stylesheet" href="css/articulos.css">
+
+    <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+
+</head>
+
+<body>
+
+    <!--Header - menu-->
+    <header>
+
+        <div class="header-content">
+
+            <div class="logo">
+                <h1>Entrelineas<b>PE</b></h1>
+            </div>
+
+            <div class="menu" id="show-menu">
+
+                <nav>
+                    <ul>
+                        <li><a href="index.html"> <i class="fas fa-home"></i> Inicio</a></li>
+                        <li><a href="articulos.html"> <i class="fas fa-file-alt"></i>Artículos</a></li>
+                        <li><a href="#"> <i class="fas fa-headset"></i> Contacto</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+            <div id="ctn-icon-search">
+                <i class="fas fa-search" id="icon-search"></i>
+            </div>
+
+        </div>
+
+        <div id="icon-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </header>
+
+    <div id="ctn-bars-search">
+        <input type="text" id="inputSearch" placeholder="¿Qué deseas buscar?">
+    </div>
+
+    <ul id="box-search">
+        <li><a href="#"><i class="fas fa-search"></i>LOREM</a></li>
+        <li><a href="#"><i class="fas fa-search"></i>LOREM</a></li>
+        <li><a href="#"><i class="fas fa-search"></i>LOREM</a></li>
+        <li><a href="#"><i class="fas fa-search"></i>LOREM</a></li>
+        <li><a href="#"><i class="fas fa-search"></i>LOREM</a></li>
+        <li><a href="#"><i class="fas fa-search"></i>LOREM</a></li>
+        <li><a href="#"><i class="fas fa-search"></i>LOREM</a></li>
+        <li><a href="#"><i class="fas fa-search"></i>LOREM</a></li>
+    </ul>
+
+    <div id="cover-ctn-search"></div>
+
+    <!--Portada-->
+
+    <div class="container-all" id="move-content">
+
+
+        <div class="blog-container-cover">
+            <div class="container-info-cover">
+                <h1>¡Encuentra tu tema interes!</h1>
+            </div>
+        </div>
+
+        <div class="container-post">
+
+            <input type="radio" id="TODOS" name="categories" value="TODOS" checked>
+            <input type="radio" id="TENDENCIA" name="categories" value="TENDENCIA">
+            <input type="radio" id="ENTRETENIMIENTO" name="categories" value="ENTRETENIMIENTO">
+            <input type="radio" id="POLITICA" name="categories" value="POLITICA">
+            <input type="radio" id="DEPORTES" name="categories" value="DEPORTES">
+            <input type="radio" id="SALUD" name="categories" value="SALUD">
+            <input type="radio" id="ECONOMIA" name="categories" value="ECONOMIA">
+            <input type="radio" id="FARANDULA" name="categories" value="FARANDULA">
+            <input type="radio" id="INTERNACIONAL" name="categories" value="INTERNACIONAL">
+            <input type="radio" id="RELIGION" name="categories" value="RELIGION">
+
+            <div class="category-wrapper">
+                <button class="scroll-btn left-btn"><i class="fas fa-chevron-left"></i></button>
+
+                <div class="container-category-scroll">
+                        <label for="TODOS">TODOS</label>
+                        <label for="TENDENCIA">¡TENDENCIA!</label>
+                        <label for="ENTRETENIMIENTO">ENTRETENIMIENTO</label>
+                        <label for="POLITICA">POLÍTICA</label>
+                        <label for="DEPORTES">DEPORTES</label>
+                        <label for="SALUD">SALUD</label>
+                        <label for="ECONOMIA">ECONOMÍA</label>
+                        <label for="FARANDULA">FARANDULA</label>
+                        <label for="INTERNACIONAL">INTERNACIONAL</label>
+                        <label for="RELIGION">RELIGIÓN</label>
+                </div>
+                <button class="scroll-btn right-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <div class="posts">
+
+                <div class="post" data-category="DEPORTES">
+
+                    <div class="ctn-img">
+                        <img src="https://depor.com/resizer/v2/FJPD2NDNSFA5XISXA7QXASDFU4.png?auth=b18f80b961acfec35f82043c338a9209382b945a6a3b64508509cdf74f826f25&width=1200&height=677&quality=90&smart=true"
+                            alt="">
+                    </div>
+                    <h2>📣 Con Enrique y Zambrano: Lista de convocados de Alianza Lima para el duelo contra
+                        Talleres por
+                        Copa Libertadores</h2>
+                    <span>21 abril 2025 - 11:52 am</span>
+                    <ul class="ctn-tag">
+                        <li>DEPORTES</li>
+                    </ul>
+                    <a href="articulos/art1.html"><button>Leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="HTML">
+
+                    <div class="ctn-img"><img src="img/articulos/Slider-comparacion-imagenes-js.jpg" alt="">
+                    </div>
+                    <h2>Como hacer SLIDER de comparación de imágenes</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>HTML</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="JS">
+
+                    <div class="ctn-img"><img src="img/articulos/efecto-hover-avanzado-css.jpg" alt=""></div>
+                    <h2>¡Efecto!😮 Hover ¿AVANZADO? con puro CSS</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>JS</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="JS NODEJS VUE">
+
+                    <div class="ctn-img"><img src="img/articulos/integrando-redes-sociales-WhatsApp-Messenger.jpg"
+                            alt=""></div>
+                    <h2>¡WOW!😍 Cómo integrar WhatsApp y Messenger en tu Web</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>JS</li>
+                        <li>NODEJS</li>
+                        <li>VUE</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="CSS">
+
+                    <div class="ctn-img"><img src="img/articulos/Indicador-de-scroll.jpg" alt=""></div>
+                    <h2>Como hacer INDICADOR DE SCROLL con HTML5 - CSS3 - JS</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>CSS</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="PHP">
+
+                    <div class="ctn-img"><img src="img/articulos/modo-oscuro-para-tu-web.jpg" alt=""></div>
+                    <h2>MODO OSCURO para tu página web con HTML - CSS </h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>PHP</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="CSS NODEJS">
+
+                    <div class="ctn-img"><img src="img/articulos/popup-puro-css.jpg" alt=""></div>
+                    <h2>Como hacer Popup con PURO CSS</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>CSS</li>
+                        <li>NODEJS</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="CSS NODEJS">
+
+                    <div class="ctn-img"><img src="img/articulos/popup-puro-css.jpg" alt=""></div>
+                    <h2>Como hacer Popup con PURO CSS</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>CSS</li>
+                        <li>NODEJS</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="CSS NODEJS">
+
+                    <div class="ctn-img"><img src="img/articulos/popup-puro-css.jpg" alt=""></div>
+                    <h2>Como hacer Popup con PURO CSS</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>CSS</li>
+                        <li>NODEJS</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="CSS NODEJS">
+
+                    <div class="ctn-img"><img src="img/articulos/popup-puro-css.jpg" alt=""></div>
+                    <h2>Como hacer Popup con PURO CSS</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>CSS</li>
+                        <li>NODEJS</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="CSS NODEJS">
+
+                    <div class="ctn-img"><img src="img/articulos/popup-puro-css.jpg" alt=""></div>
+                    <h2>Como hacer Popup con PURO CSS</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>CSS</li>
+                        <li>NODEJS</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+                <div class="post" data-category="CSS NODEJS">
+
+                    <div class="ctn-img"><img src="img/articulos/popup-puro-css.jpg" alt=""></div>
+                    <h2>Como hacer Popup con PURO CSS</h2>
+                    <span>26 febrero 2020 - 1:32 am</span>
+                    <ul class="ctn-tag">
+                        <li>CSS</li>
+                        <li>NODEJS</li>
+                    </ul>
+                    <a href="#"><button>leer más</button></a>
+
+                </div>
+
+            </div>
+
+            <div class="btn-container">
+                <button id="verMasBtn">Ver más</button>
+            </div>
+
+        </div>
+
+
+        <div class="container-footer">
+
+            <footer>
+                <div class="logo-footer">
+                    <img src="img/EntrelineasPE-logo.png" alt="">
+                </div>
+
+                <div class="redes-footer">
+                    <a href="#"><i class="fab fa-facebook-f icon-redes-footer"></i></a>
+                    <a href="#"><i class="fab fa-instagram icon-redes-footer"></i></a>
+                </div>
+
+                <hr>
+                <h4>© 2020 EntrelineasPE - Todos los Derechos Reservados</h4>
+
+            </footer>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

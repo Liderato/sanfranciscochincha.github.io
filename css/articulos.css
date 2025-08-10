@@ -1,0 +1,373 @@
+/*Portada*/
+
+.blog-container-cover{
+    width: 100%;
+    height: 500px;
+    position: relative;
+    margin-top: 80px;
+    background-image: url(../img/img3.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.blog-container-cover:before{
+    content: '';
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 38, 38, 0.322);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.container-info-cover{
+    max-width: 800px;
+    height: 500px;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.container-info-cover h1{
+    font-size: 60px;
+    font-weight: 500;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.container-info-cover p{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+/*BOTON VER MAS ARTICULOS*/
+
+.btn-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+  }
+  
+  #verMasBtn {
+    padding: 12px 30px;
+    background-color: #fd4646;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  #verMasBtn:hover{
+    opacity: 0.9;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    #verMasBtn {
+      width: 90%;
+      font-size: 14px;
+    }
+  }
+
+/*Contenedor de categorias*/
+
+input[type="radio"]{
+    display: none;
+}
+
+.container-category-scroll{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-wrap: column;
+    margin-top: 20px;
+}
+
+.container-category-scroll label{
+    padding: 6px 40px;
+    margin: 10px;
+    font-size: 20px;
+    background: #e2e2e2;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.container-category-scroll label:hover{
+    opacity: 0.8;
+}
+
+/*SCROLL DE LAS CATEGORIAS*/
+
+/* Contenedor principal */
+.category-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 20px 0;
+    overflow: hidden; /* Asegura que el contenedor no muestre el scroll */
+}
+
+.container-category-scroll {
+    display: flex;
+    flex-direction: row;
+    touch-action: pan-x;
+    gap: 10px;
+    max-width: 100%;
+    overflow-x: auto; /* Permite el desplazamiento horizontal */
+    padding-bottom: 10px;
+    flex: 1;
+}
+
+/* Ocultar la barra de desplazamiento */
+.container-category-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* Estilo para las etiquetas de categorías */
+.container-category-scroll label {
+    white-space: nowrap;
+    background-color: #eee;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Efecto hover */
+.container-category-scroll label:hover {
+    background-color: #ddd;
+}
+
+/* Botones de desplazamiento */
+.scroll-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    padding: 35px;
+    cursor: pointer;
+    color: #444;
+    z-index: 10;
+}
+
+/* Botón izquierdo */
+.left-btn {
+    position: absolute;
+    left: 0;
+    background: linear-gradient(to right, white, transparent);
+}
+
+/* Botón derecho */
+.right-btn {
+    position: absolute;
+    right: 0;
+    background: linear-gradient(to left, white, transparent);
+}
+
+/* Media Queries para hacerlo responsive */
+
+/* En pantallas más pequeñas (como tabletas) */
+@media (max-width: 768px) {
+    .category-wrapper {
+        flex-direction: column; /* Coloca los botones de las categorías en columna */
+        align-items: flex-start; /* Alinea los botones al inicio */
+    }
+
+    .container-category-scroll {
+        flex-direction: row; /* Mantenemos el scroll horizontal */
+        gap: 5px; /* Reducimos el espacio entre las categorías */
+        max-height: 300px; /* Altura máxima para que aparezca el scroll */
+        overflow-x: auto; /* Desplazamiento horizontal */
+    }
+
+    .container-category-scroll label {
+        padding: 6px 12px; /* Ajustamos el padding */
+        font-size: 14px; /* Hacemos el texto más pequeño en pantallas pequeñas */
+    }
+}
+
+/* En pantallas más pequeñas (como móviles) */
+@media (max-width: 480px) {
+    .category-wrapper {
+        flex-direction: column;
+    }
+
+    .container-category-scroll {
+        flex-direction: row;
+        gap: 5px;
+        max-height: 250px;
+    }
+
+    .container-category-scroll label {
+        font-size: 12px; /* Reducimos el tamaño del texto aún más */
+    }
+
+    .scroll-btn {
+        padding: 10px;
+        font-size: 16px; /* Reducimos el tamaño de los botones de flechas */
+    }
+}
+
+/* En pantallas muy grandes (como pantallas de escritorio) */
+@media (min-width: 1200px) {
+    .category-wrapper {
+        justify-content: flex-start; /* Para pantallas más grandes, los elementos pueden estar más separados */
+    }
+
+    .container-category-scroll {
+        gap: 20px; /* Aumentamos el espacio entre las categorías en pantallas grandes */
+    }
+
+    .container-category-scroll label {
+        font-size: 18px; /* Aumentamos el tamaño del texto en pantallas grandes */
+    }
+
+    .scroll-btn {
+        padding: 15px;
+        font-size: 20px; /* Aumentamos el tamaño de las flechas */
+    }
+}
+
+/*Post - Publicaciones*/
+
+.container-post{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.posts{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.posts .post{
+    background: #fff;
+    box-shadow: 0 0 20px -20px black;
+    border-radius: 6px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.post .ctn-img{
+    width: 100%;
+}
+
+.post .ctn-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.post h2{
+    font-size: 18px;
+    margin-top: 20px;
+    padding: 0px 20px;
+}
+
+.post span{
+    display: block;
+    margin-top: 10px;
+    padding: 0px 20px;
+}
+
+.ctn-tag{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 16px;
+    margin-top: 10px;
+}
+
+.ctn-tag li{
+    list-style: none;
+    font-size: 14px;
+    margin: 4px;
+    padding: 6px 10px;
+    background: #e8e8e8;
+    cursor: default;
+}
+
+
+.post button{
+    margin-top: 20px;
+    margin-left: 20px;
+    padding: 10px 50px;
+    font-size: 16px;
+    background: #fd4646;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.post button:hover{
+    opacity: 0.9;
+}
+
+
+/*sistema de filtrado*/
+
+[value="TODOS"]:checked ~ .posts .post[data-category]{
+    display: block;
+}
+
+[value="TENDENCIA"]:checked ~ .posts .post:not([data-category~="TENDENCIA"]),
+[value="ENTRETENIMIENTO"]:checked ~ .posts .post:not([data-category~="ENTRETENIMIENTO"]),
+[value="POLITICA"]:checked ~ .posts .post:not([data-category~="POLITICA"]),
+[value="DEPORTES"]:checked ~ .posts .post:not([data-category~="DEPORTES"]),
+[value="SALUD"]:checked ~ .posts .post:not([data-category~="SALUD"]),
+[value="ECONOMIA"]:checked ~ .posts .post:not([data-category~="ECONOMIA"]),
+[value="FARANDULA"]:checked ~ .posts .post:not([data-category~="FARANDULA"]),
+[value="INTERNACIONAL"]:checked ~ .posts .post:not([data-category~="INTERNACIONAL"]),
+[value="RELIGION"]:checked ~ .posts .post:not([data-category~="RELIGION"]){
+    display: none;
+}
+
+[value="TODOS"]:checked ~ .category-wrapper .container-category-scroll label[for="TODOS"],
+[value="TENDENCIA"]:checked ~ .category-wrapper .container-category-scroll label[for="TENDENCIA"], 
+[value="ENTRETENIMIENTO"]:checked ~ .category-wrapper .container-category-scroll label[for="ENTRETENIMIENTO"],
+[value="POLITICA"]:checked ~ .category-wrapper .container-category-scroll label[for="POLITICA"],
+[value="DEPORTES"]:checked ~ .category-wrapper .container-category-scroll label[for="DEPORTES"],
+[value="SALUD"]:checked ~ .category-wrapper .container-category-scroll label[for="SALUD"],
+[value="ECONOMIA"]:checked ~ .category-wrapper .container-category-scroll label[for="ECONOMIA"], 
+[value="FARANDULA"]:checked ~ .category-wrapper .container-category-scroll label[for="FARANDULA"],
+[value="INTERNACIONAL"]:checked ~ .category-wrapper .container-category-scroll label[for="INTERNACIONAL"],  
+[value="RELIGION"]:checked ~ .category-wrapper .container-category-scroll label[for="RELIGION"] {
+    background: #fd4646;
+    color: #fff;
+}
+
+@media screen and (max-width: 1200px){
+    .posts{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width: 900px){
+    .posts{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 580px){
+    .posts{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
